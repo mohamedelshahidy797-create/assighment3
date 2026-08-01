@@ -1,0 +1,21 @@
+/*
+PART 1*********
+
+
+Q1:  it's a loop that keeps checking: "Is the call stack empty? Is there a callback waiting to run?" If yes, it picks up that callback and executes it.
+
+Q2: libuv is a C library that node.js uses and provides the event loop and handel the fs
+
+Q3: cuz node.js doesn't wait when i call an async function
+
+Q4: call stack: where your currently-executing js code lives function calls stacked on top of each other
+
+event queue: where completed async callbacks wait in line to be executed once the call stack is empty
+
+event loop : it constantly checks if the call stack is empty and if it is empty it pulls the next callback from the queue and pushes it onto the call stack to run
+
+Q5:the thread pool is a set of worker threads used for operations that can't be done asynchronously done at the OS level it has 4 threads. You can change this by setting the environment variable before starting your app
+
+Q6 : blocking code runs synchronously it holds up the call stack until it finishes
+non-blocking code hands the operation off and continues executing the rest of your code immediately
+*/
